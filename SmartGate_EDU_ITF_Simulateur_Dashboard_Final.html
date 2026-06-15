@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SmartGate EDU – ITF</title>
+<style>
+:root{
+  --blue:#0f2f57; --blue2:#174c86; --gold:#f4c542; --bg:#f4f7fb;
+  --green:#16a34a; --orange:#f59e0b; --red:#dc2626; --card:#ffffff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:Tahoma, Arial, sans-serif; background:var(--bg); color:#1f2937;
+}
+header{
+  background:linear-gradient(135deg,var(--blue),var(--blue2));
+  color:white; padding:28px 18px; text-align:center; border-bottom:6px solid var(--gold);
+}
+header h1{margin:0; font-size:34px; color:var(--gold)}
+header h2{margin:10px 0 4px; font-size:22px}
+header p{margin:6px 0; opacity:.95}
+.container{max-width:1200px; margin:auto; padding:22px}
+.section{
+  background:var(--card); border-radius:18px; padding:22px; margin-bottom:22px;
+  box-shadow:0 6px 18px rgba(15,47,87,.12);
+}
+.section h2{margin-top:0; color:var(--blue); border-right:5px solid var(--gold); padding-right:10px}
+.identity{
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-top:18px
+}
+.id-card{
+  background:#eef5ff; border:1px solid #d8e7fb; border-radius:14px; padding:14px; text-align:center; font-weight:bold
+}
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px}
+.kpi{
+  border-radius:16px; padding:20px; text-align:center; color:white; min-height:120px;
+  display:flex; flex-direction:column; justify-content:center; box-shadow:0 5px 14px rgba(0,0,0,.12)
+}
+.kpi span{font-size:15px; opacity:.95}
+.kpi b{font-size:34px; margin-top:8px}
+.kpi.blue{background:#2563eb}.kpi.red{background:var(--red)}.kpi.orange{background:var(--orange)}.kpi.green{background:var(--green)}.kpi.dark{background:#334155}
+.controls{
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; align-items:end
+}
+label{font-weight:bold; color:var(--blue)}
+input,select{
+  width:100%; padding:12px; border:1px solid #cbd5e1; border-radius:10px; margin-top:6px; font-size:15px
+}
+.btns{display:flex; flex-wrap:wrap; gap:10px; margin-top:16px}
+button{
+  border:0; border-radius:12px; padding:13px 18px; cursor:pointer; font-weight:bold; font-size:15px; color:white
+}
+.open{background:var(--green)} .close{background:var(--red)} .csv{background:#0f766e} .reset{background:#64748b}
+.alert{
+  margin-top:15px; padding:15px; border-radius:12px; background:#eef2ff; font-weight:bold; text-align:center
+}
+table{width:100%; border-collapse:collapse; overflow:hidden; border-radius:12px; background:white; margin-top:14px}
+th,td{border:1px solid #e5e7eb; padding:10px; text-align:center}
+th{background:var(--blue); color:white}
+.badge{padding:5px 9px; border-radius:999px; color:white; font-size:13px; display:inline-block}
+.low{background:var(--green)} .med{background:var(--orange)} .high{background:var(--red)}
+.formula{
+  background:#0f172a; color:#fff; direction:ltr; text-align:center; padding:16px; border-radius:14px; font-size:18px; margin:12px 0
+}
+.footer{
+  background:var(--blue); color:white; text-align:center; padding:24px; margin-top:25px; border-top:5px solid var(--gold)
+}
+.small{font-size:14px; color:#475569; line-height:1.9}
+ul{line-height:2}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>SmartGate EDU – ITF</h1>
+  <h2>نظام ذكي لتتبع وقيادة تدفقات العبور والزمن ببوابة المؤسسة التعليمية</h2>
+  <p><b>من تدبير البوابة إلى القيادة الذكية للمؤسسة التعليمية</b></p>
+</header>
+
+<div class="container">
+
+  <section class="section">
+    <h2>🎓 بطاقة تعريفية بالمشروع</h2>
+    <div class="identity">
+      <div class="id-card">👥 مجموعة الأمل – الفوج الثاني</div>
+      <div class="id-card">🎓 الأطر الإدارية المتدربة – مسلك الإدارة التربوية</div>
+      <div class="id-card">🏫 المركز الجهوي لمهن التربية والتكوين سوس ماسة</div>
+      <div class="id-card">📅 السنة التكوينية: 2025 – 2026</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>📚 سياق المشروع</h2>
+    <p class="small">
+      تم إنجاز هذا المشروع في إطار توظيف مبادئ التقويم المؤسساتي والقيادة بالمعطيات
+      <b>(Data Driven Leadership)</b> وضمان الجودة بالمؤسسات التعليمية، من خلال تصميم نظام رقمي
+      لتتبع عمليات فتح وإغلاق بوابة المؤسسة وتحليل تدفقات العبور بشكل آني ودوري قصد دعم اتخاذ القرار الإداري والتربوي.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>📊 تعريف مؤشر ITF – Indice Temps Flux</h2>
+    <p class="small">
+      مؤشر الزمن والتدفق هو مؤشر تدبيري يربط بين <b>عدد العابرين</b> و<b>توقيت العبور</b>
+      و<b>مدى احترام الزمن المدرسي</b>. ويهدف إلى التمييز بين الحركات العادية والحركات التي تستوجب المراقبة أو التدخل الفوري.
+    </p>
+    <div class="formula">ITF = (عدد الحركات المصنفة "خطر" ÷ إجمالي الحركات المسجلة) × 100</div>
+    <table>
+      <tr><th>المستوى</th><th>اللون</th><th>القرار</th></tr>
+      <tr><td>منخفض</td><td>🟢 أخضر</td><td>تسجيل العملية فقط</td></tr>
+      <tr><td>مراقبة</td><td>🟠 برتقالي</td><td>تتبع ومراقبة</td></tr>
+      <tr><td>خطر</td><td>🔴 أحمر</td><td>تنبيه فوري وتدخل إداري</td></tr>
+    </table>
+  </section>
+
+  <section class="section">
+    <h2>⚙️ Simulateur de Porte</h2>
+    <div class="controls">
+      <div>
+        <label>عدد العابرين</label>
+        <input type="number" id="passages" min="0" value="1" />
+      </div>
+      <div>
+        <label>مصدر البيانات</label>
+        <select id="source">
+          <option>إدخال يدوي</option>
+          <option>محاكاة حساس حركة</option>
+          <option>كاميرا مراقبة</option>
+          <option>QR Code</option>
+        </select>
+      </div>
+      <div>
+        <label>سبب العملية</label>
+        <select id="reason">
+          <option>ولوج/خروج عادي</option>
+          <option>تأخر متعلم</option>
+          <option>زيارة إدارية</option>
+          <option>طارئ</option>
+          <option>حركة غير مبررة</option>
+        </select>
+      </div>
+    </div>
+    <div class="btns">
+      <button class="open" onclick="recordEvent('فتح الباب')">فتح الباب</button>
+      <button class="close" onclick="recordEvent('إغلاق الباب')">إغلاق الباب</button>
+      <button class="csv" onclick="exportCSV()">تصدير CSV</button>
+      <button class="reset" onclick="resetData()">إعادة التهيئة</button>
+    </div>
+    <div id="alert" class="alert">جاهز لتسجيل العمليات بشكل آلي مع التاريخ والساعة.</div>
+  </section>
+
+  <section class="section">
+    <h2>📈 لوحة القيادة الرقمية</h2>
+    <div class="grid">
+      <div class="kpi blue"><span>إجمالي العابرين</span><b id="totalPassages">0</b></div>
+      <div class="kpi dark"><span>إجمالي الحركات المسجلة</span><b id="totalEvents">0</b></div>
+      <div class="kpi red"><span>عدد حالات الخطر</span><b id="dangerCount">0</b></div>
+      <div class="kpi orange"><span>عدد حالات المراقبة</span><b id="watchCount">0</b></div>
+      <div class="kpi green"><span>عدد مرات فتح الباب</span><b id="openCount">0</b></div>
+      <div class="kpi dark"><span>عدد مرات إغلاق الباب</span><b id="closeCount">0</b></div>
+      <div class="kpi red"><span>مؤشر ITF</span><b id="itf">0%</b></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>🗂️ قاعدة البيانات المسجلة</h2>
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>ID</th><th>التاريخ</th><th>الساعة</th><th>نوع الحدث</th><th>عدد العابرين</th>
+          <th>الفترة الزمنية</th><th>نوع الفترة</th><th>مستوى الخطورة</th><th>القرار</th><th>مصدر البيانات</th><th>السبب</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section class="section">
+    <h2>🚀 آفاق التطوير</h2>
+    <ul>
+      <li>ربط النظام بمستشعر حركة حقيقي (Motion Sensor).</li>
+      <li>إرسال تنبيهات فورية للحارس العام والإدارة.</li>
+      <li>تطوير تطبيق ويب أو تطبيق محمول.</li>
+      <li>ربط النظام بمنظومة معلومات المؤسسة.</li>
+      <li>توظيف الذكاء الاصطناعي للتنبؤ بفترات الخطر.</li>
+      <li>إدماج المشروع ضمن منظومة التقويم المؤسساتي وضمان الجودة.</li>
+    </ul>
+  </section>
+
+</div>
+
+<div class="footer">
+  <b>SmartGate EDU – ITF © 2026</b><br>
+  مجموعة الأمل – الفوج الثاني<br>
+  الأطر الإدارية المتدربة – مسلك الإدارة التربوية<br>
+  المركز الجهوي لمهن التربية والتكوين سوس ماسة – السنة التكوينية 2025 – 2026
+</div>
+
+<script>
+let records = JSON.parse(localStorage.getItem("smartgate_records_v3") || "[]");
+
+function pad(n){return String(n).padStart(2,"0")}
+function nowParts(){
+  const d = new Date();
+  return {
+    date: `${pad(d.getDate())}/${pad(d.getMonth()+1)}/${d.getFullYear()}`,
+    time: `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`,
+    minutes: d.getHours()*60 + d.getMinutes()
+  }
+}
+
+function classify(minutes){
+  const ranges = [
+    [0, 494, "قبل بداية الدراسة", "عادي"],
+    [495, 645, "زمن التعلم 1 صباحاً", "غير مطابق"],
+    [646, 659, "استراحة صباحية", "مراقبة"],
+    [660, 790, "زمن التعلم 2 صباحاً", "غير مطابق"],
+    [791, 809, "ما بين الفترتين", "مراقبة"],
+    [810, 945, "زمن التعلم 1 مساءً", "غير مطابق"],
+    [946, 959, "استراحة مسائية", "مراقبة"],
+    [960, 1090, "زمن التعلم 2 مساءً", "غير مطابق"],
+    [1091, 1105, "خروج عادي", "عادي"],
+    [1106, 1439, "بعد نهاية اليوم الدراسي", "غير مطابق"]
+  ];
+  let found = ranges.find(r => minutes >= r[0] && minutes <= r[1]);
+  let periode = found ? found[2] : "غير محدد";
+  let type = found ? found[3] : "غير محدد";
+  let risk = "منخفض", decision = "تسجيل العملية فقط", cls="low";
+  if(type === "غير مطابق"){risk="خطر"; decision="تنبيه فوري وتدخل إداري"; cls="high";}
+  else if(type === "مراقبة"){risk="متوسط"; decision="تتبع ومراقبة"; cls="med";}
+  return {periode,type,risk,decision,cls};
+}
+
+function recordEvent(eventType){
+  const np = parseInt(document.getElementById("passages").value || "0",10);
+  const source = document.getElementById("source").value;
+  const reason = document.getElementById("reason").value;
+  const n = nowParts();
+  const c = classify(n.minutes);
+  const rec = {
+    id: records.length + 1,
+    date: n.date, time: n.time, eventType, passages: np,
+    periode: c.periode, type: c.type, risk: c.risk,
+    decision: c.decision, source, reason
+  };
+  records.push(rec);
+  localStorage.setItem("smartgate_records_v3", JSON.stringify(records));
+  document.getElementById("alert").innerHTML =
+    `تم تسجيل العملية: <b>${eventType}</b> | ${c.periode} | مستوى الخطورة: <span class="badge ${c.cls}">${c.risk}</span> | القرار: ${c.decision}`;
+  render();
+}
+
+function render(){
+  const tbody = document.querySelector("#dataTable tbody");
+  tbody.innerHTML = "";
+  let totalP=0, danger=0, watch=0, open=0, close=0;
+  records.forEach(r=>{
+    totalP += Number(r.passages)||0;
+    if(r.risk==="خطر") danger++;
+    if(r.risk==="متوسط") watch++;
+    if(r.eventType==="فتح الباب") open++;
+    if(r.eventType==="إغلاق الباب") close++;
+    const cls = r.risk==="خطر" ? "high" : (r.risk==="متوسط" ? "med" : "low");
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td>${r.id}</td><td>${r.date}</td><td>${r.time}</td><td>${r.eventType}</td><td>${r.passages}</td>
+      <td>${r.periode}</td><td>${r.type}</td><td><span class="badge ${cls}">${r.risk}</span></td>
+      <td>${r.decision}</td><td>${r.source}</td><td>${r.reason}</td>`;
+    tbody.appendChild(tr);
+  });
+  document.getElementById("totalPassages").innerText = totalP;
+  document.getElementById("totalEvents").innerText = records.length;
+  document.getElementById("dangerCount").innerText = danger;
+  document.getElementById("watchCount").innerText = watch;
+  document.getElementById("openCount").innerText = open;
+  document.getElementById("closeCount").innerText = close;
+  document.getElementById("itf").innerText = records.length ? ((danger/records.length)*100).toFixed(1)+"%" : "0%";
+}
+
+function exportCSV(){
+  const headers = ["ID","Date","Heure","Type_Evenement","Nb_Passages","Periode","Type_Periode","Niveau_Risque","Decision","Source_Donnees","Raison"];
+  const rows = records.map(r=>[r.id,r.date,r.time,r.eventType,r.passages,r.periode,r.type,r.risk,r.decision,r.source,r.reason]);
+  const csv = "\uFEFF" + [headers, ...rows].map(row=>row.map(v=>`"${String(v).replaceAll('"','""')}"`).join(";")).join("\n");
+  const blob = new Blob([csv], {type:"text/csv;charset=utf-8;"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = "SmartGate_EDU_ITF_Base_Donnees.csv"; a.click();
+  URL.revokeObjectURL(url);
+}
+
+function resetData(){
+  if(confirm("هل تريد حذف جميع البيانات المسجلة؟")){
+    records=[]; localStorage.removeItem("smartgate_records_v3"); render();
+    document.getElementById("alert").innerText = "تمت إعادة التهيئة.";
+  }
+}
+render();
+</script>
+</body>
+</html>
